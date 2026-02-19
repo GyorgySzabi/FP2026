@@ -27,7 +27,7 @@ II. Könyvtárfüggvények használata nélkül, illetve halmazkifejezéseket al
 - n-ig a páratlan összetett számok listáját,
 - az n-nél kisebb Pitágorászi számhármasokat,
 - a következő listát: $$[(\texttt{a},0), (\texttt{b},1),\ldots, (\texttt{z}, 25)]$$,
-- a következő listát: $$[(0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0)]$$, majd általánosítsuk a feladatot.
+- a következő listát: $$[(0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0)]$$, majd általánosítsuk a feladatot. 
 - azt a listát, ami felváltva tartalmaz True és False értékeket.
 
 **Megoldott feladatok:**
